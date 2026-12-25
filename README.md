@@ -18,6 +18,14 @@ On **Aciona**, I defined how a manager could change the priority, record the rea
 - **IA das Vagas · Founder & Product Lead.** A résumé score alone leaves candidates guessing what to fix. I split the feedback into clarity, formatting and keywords. On the editorial side, [the workflow checks sources and stops at a WordPress draft](https://github.com/hugomorasneto/ia-das-vagas-editorial-automation/blob/main/docs/case-study-en.md) for human review.
 - **ProdForge.** I designed a way to turn a rough brief into a user story, testable acceptance criteria and open questions for engineering and QA. [Explore the product](https://prodforge.techtupa.com.br/en/#produto) · [Browse the repository](https://github.com/hugomorasneto/ajuda-pm)
 
+## Support my open-source work
+
+What if a customer cancels an order twice? [ProdForge](https://github.com/hugomorasneto/ajuda-pm) helps teams turn that question into acceptance criteria. [Human Review Kit](https://github.com/techtupa/human-review-kit) lets you test what happens when two tabs submit conflicting decisions.
+
+[**♡ Sponsor me on GitHub**](https://github.com/sponsors/hugomorasneto?metadata_campaign=profile_en) · [Watch the 26-second walkthrough](https://github.com/techtupa/human-review-kit/releases/tag/v1.0.0)
+
+Sponsorship helps me maintain tests and examples in English and Portuguese.
+
 ## Português
 
 Sou **Hugo Moraes Neto**, Senior Product Manager. Comecei no desenvolvimento de software e trabalho há mais de 20 anos em tecnologia. Na Strada, coordenei uma integração de pagamentos em ambiente regulado que entrou em produção em janeiro de 2025.
@@ -37,3 +45,11 @@ No **Aciona**, defini como o síndico poderia alterar a prioridade, registrar o 
 - **Tech Tupã · Founder & Product Lead.** Desenhei o fluxo de pesquisa de empresas e qualificação de oportunidades. Na demonstração, repetir o pedido reabre a mesma proposta e evita uma duplicata. [Experimente a Astrid com dados fictícios](https://hugomorasneto.github.io/techtupa-pic-ai-sales-agent-demo/) ou [confira os testes](https://github.com/hugomorasneto/techtupa-pic-ai-sales-agent-demo/blob/main/docs/evaluation.md).
 - **IA das Vagas · Founder & Product Lead.** Uma nota sozinha diz pouco sobre o que revisar no currículo. Organizei as sugestões por clareza, formatação e palavras-chave. Na frente editorial, [o fluxo confere as fontes e prepara um rascunho no WordPress](https://github.com/hugomorasneto/ia-das-vagas-editorial-automation/blob/main/README.pt-BR.md) para revisão humana.
 - **ProdForge.** Desenhei um fluxo que transforma um briefing em história de usuário, critérios de aceite testáveis e dúvidas para discutir com engenharia e QA. [Veja o repositório](https://github.com/hugomorasneto/ajuda-pm)
+
+### Apoie meu trabalho de código aberto
+
+O que acontece se alguém tentar cancelar o mesmo pedido duas vezes? O [ProdForge](https://github.com/hugomorasneto/ajuda-pm) ajuda a transformar essa pergunta em critérios de aceite. Com o [Human Review Kit](https://github.com/techtupa/human-review-kit/blob/main/README.pt-BR.md), você pode testar duas decisões conflitantes em abas diferentes.
+
+[**♡ Apoiar pelo GitHub Sponsors**](https://github.com/sponsors/hugomorasneto?metadata_campaign=profile_pt) · [Ver a demonstração de 26 segundos](https://github.com/techtupa/human-review-kit/releases/tag/v1.0.0)
+
+O apoio ajuda a manter os testes e os exemplos em português e inglês.
