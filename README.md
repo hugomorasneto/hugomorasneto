@@ -1,6 +1,6 @@
 ![Hugo Moraes Neto · Senior Product Manager](./banner.svg)
 
-[<img src="./work.svg" alt="" width="18" align="center"> **Portfolio**](https://techtupa.com.br/en/projects/) · [<img src="./contact.svg" alt="" width="18" align="center"> **LinkedIn**](https://www.linkedin.com/in/hugomoraesneto/) · [<img src="./language.svg" alt="" width="18" align="center"> **Português**](#português)
+[<img src="./work.svg" alt="" width="18" align="center"> **Portfolio**](https://techtupa.com.br/en/projects/) · [<img src="./contact.svg" alt="" width="18" align="center"> **LinkedIn**](https://www.linkedin.com/in/hugomoraesneto/) · [<img src="./language.svg" alt="" width="18" align="center"> **Português**](#user-content-português)
 
 I’m **Hugo Moraes Neto**, a Senior Product Manager based in Brazil. I started in software development and have spent over 20 years in technology. At Strada, I coordinated a regulated payment integration that went live in January 2025.
 
