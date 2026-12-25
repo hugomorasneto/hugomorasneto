@@ -20,9 +20,9 @@ On **Aciona**, I defined how a manager could change the priority, record the rea
 
 ## Support my open-source work
 
-What if a customer cancels an order twice? [ProdForge](https://github.com/hugomorasneto/ajuda-pm) helps teams turn that question into acceptance criteria. [Human Review Kit](https://github.com/techtupa/human-review-kit) lets you test what happens when two tabs submit conflicting decisions.
+What if a customer cancels an order twice? [ProdForge](https://github.com/hugomorasneto/ajuda-pm) helps teams turn that question into acceptance criteria. [Human Review Kit](https://github.com/hugomorasneto/human-review-kit) lets you test what happens when two tabs submit conflicting decisions.
 
-[**♡ Sponsor me on GitHub**](https://github.com/sponsors/hugomorasneto?metadata_campaign=profile_en) · [Watch the 26-second walkthrough](https://github.com/techtupa/human-review-kit/releases/tag/v1.0.0)
+[**♡ Sponsor me on GitHub**](https://github.com/sponsors/hugomorasneto?metadata_campaign=profile_en) · [Watch the 26-second walkthrough](https://github.com/hugomorasneto/human-review-kit/releases/tag/v1.0.0)
 
 Sponsorship helps me maintain tests and examples in English and Portuguese.
 
@@ -48,8 +48,8 @@ No **Aciona**, defini como o síndico poderia alterar a prioridade, registrar o 
 
 ### Apoie meu trabalho de código aberto
 
-O que acontece se alguém tentar cancelar o mesmo pedido duas vezes? O [ProdForge](https://github.com/hugomorasneto/ajuda-pm) ajuda a transformar essa pergunta em critérios de aceite. Com o [Human Review Kit](https://github.com/techtupa/human-review-kit/blob/main/README.pt-BR.md), você pode testar duas decisões conflitantes em abas diferentes.
+O que acontece se alguém tentar cancelar o mesmo pedido duas vezes? O [ProdForge](https://github.com/hugomorasneto/ajuda-pm) ajuda a transformar essa pergunta em critérios de aceite. Com o [Human Review Kit](https://github.com/hugomorasneto/human-review-kit/blob/main/README.pt-BR.md), você pode testar duas decisões conflitantes em abas diferentes.
 
-[**♡ Apoiar pelo GitHub Sponsors**](https://github.com/sponsors/hugomorasneto?metadata_campaign=profile_pt) · [Ver a demonstração de 26 segundos](https://github.com/techtupa/human-review-kit/releases/tag/v1.0.0)
+[**♡ Apoiar pelo GitHub Sponsors**](https://github.com/sponsors/hugomorasneto?metadata_campaign=profile_pt) · [Ver a demonstração de 26 segundos](https://github.com/hugomorasneto/human-review-kit/releases/tag/v1.0.0)
 
 O apoio ajuda a manter os testes e os exemplos em português e inglês.
