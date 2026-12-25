@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title desc">
+  <title id="title">Hugo Moraes Neto · Senior Product Manager</title>
+  <desc id="desc">A route branches at a decision point. One path leads to a check mark.</desc>
+  <rect width="1200" height="288" rx="20" fill="#0a1427"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="53" y="135" fill="#f6f9ff" font-size="72" font-weight="700" letter-spacing="-2.6">Hugo Moraes Neto</text>
+    <text x="56" y="205" fill="#aed4ff" font-size="49" font-weight="500" letter-spacing="-1">Senior Product Manager</text>
+  </g>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M782 144 H867 C950 144 940 240 1022 240 H1200" stroke="#637da6" stroke-width="6" stroke-dasharray="11 15"/>
+    <path d="M820 -10 V67 Q820 144 887 144 H1200" stroke="#344c72" stroke-width="7"/>
+    <path d="M782 144 H867 C961 144 929 57 1022 57 H1080 Q1136 57 1136 113 V144" stroke="#68dbcb" stroke-width="10"/>
+    <circle cx="782" cy="144" r="16" fill="#0a1427" stroke="#68dbcb" stroke-width="8"/>
+    <path d="M867 104 L907 144 867 184 827 144Z" fill="#0a1427" stroke="#b6a4ff" stroke-width="9"/>
+    <circle cx="867" cy="144" r="8" fill="#b6a4ff"/>
+    <circle cx="1136" cy="144" r="40" fill="#68dbcb"/>
+    <path d="M1117 144 l13 13 25 -28" stroke="#0a1427" stroke-width="9"/>
+  </g>
+</svg>
